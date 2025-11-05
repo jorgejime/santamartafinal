@@ -1,0 +1,7 @@
+{
+  "name": "Explorador Interactivo de Colombia",
+  "description": "Explora ciudades en Colombia con un asistente de IA conversacional. Usa tu voz para buscar comercios, atracciones turísticas, servicios y más, con información en tiempo real de Google Maps.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
